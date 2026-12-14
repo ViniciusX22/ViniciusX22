@@ -19,10 +19,19 @@
 
 <script lang="ts" setup>
 const { locale, locales, setLocale } = useI18n()
+const { $posthog: posthog } = useNuxtApp()
 
 const handleLocaleChange = (e: Event) => {
   const target = e.target as HTMLSelectElement
   const selectedLocale = target.value
+  posthog?.capture('locale_changed', {
+    from_locale: locale.value,
+    to_locale: selectedLocale
+  })
+  posthog?.logger.info('locale changed', {
+    from_locale: locale.value,
+    to_locale: selectedLocale
+  })
   setLocale(selectedLocale)
 }
 </script>

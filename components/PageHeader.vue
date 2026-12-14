@@ -32,6 +32,7 @@
         href="https://github.com/ViniciusX22"
         :aria-label="$t('github.label')"
         target="_blank"
+        @click="posthog?.capture('social_link_clicked', { network: 'github' })"
       >
         <Icon
           name="uil:github"
@@ -43,6 +44,7 @@
         :href="`https://www.linkedin.com/in/vinicius-xavier-s/${locale == 'pt' ? '?locale=pt_BR' : ''}`"
         :aria-label="$t('linkedin.label')"
         target="_blank"
+        @click="posthog?.capture('social_link_clicked', { network: 'linkedin' })"
       >
         <Icon
           name="uil:linkedin"
@@ -56,4 +58,5 @@
 </template>
 <script lang="ts" setup>
 const { locale } = useI18n()
+const { $posthog: posthog } = useNuxtApp()
 </script>
