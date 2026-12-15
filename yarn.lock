@@ -1095,6 +1095,46 @@
   dependencies:
     "@posthog/types" "^1.428.2"
 
+"@posthog/hog-darwin-arm64@1.3.1":
+  version "1.3.1"
+  resolved "https://registry.yarnpkg.com/@posthog/hog-darwin-arm64/-/hog-darwin-arm64-1.3.1.tgz#03eb22ecef86d162a5bd08819f1976a2b6867d49"
+  integrity sha512-XE4jS7AvJme/X6QyoIZVyGnfXNlfr6Ef7T+4pT5lTlHvA7JZc9xcmvn4DiiXLGQ5Bnd9l7t0eCIxSHs3Li2bOA==
+
+"@posthog/hog-darwin-x64@1.3.1":
+  version "1.3.1"
+  resolved "https://registry.yarnpkg.com/@posthog/hog-darwin-x64/-/hog-darwin-x64-1.3.1.tgz#877d0b0709706156ebe09bb73bab5b13d8d6952e"
+  integrity sha512-RjxYnkbOFQe3PliJQxre0MFdx5AXc14oXBJ2gUiRjqpv4pR9+MeeOwUWKU6PcSVQjZDxsQSf8JViZM5lnWI5eQ==
+
+"@posthog/hog-linux-arm64-musl@1.3.1":
+  version "1.3.1"
+  resolved "https://registry.yarnpkg.com/@posthog/hog-linux-arm64-musl/-/hog-linux-arm64-musl-1.3.1.tgz#aaaebe601dc579dc6e24aa803c65011f81a9bb9e"
+  integrity sha512-W0psCq75GmABXiTrGDDrAKMdezta4CkgjSuHf2DV9wT/koyAAwomQuOdX1KKlRJK0lMX/D9tXHt3mz0FJVhZuQ==
+
+"@posthog/hog-linux-arm64@1.3.1":
+  version "1.3.1"
+  resolved "https://registry.yarnpkg.com/@posthog/hog-linux-arm64/-/hog-linux-arm64-1.3.1.tgz#c658f229c53a9028142e5b8d87501459c3db7de9"
+  integrity sha512-JNVZzFj2Q1kKuL2KY2DDCJrgiUKhgKxV6UND3gLmfJ/2iX47dw4yedrkuPCbnOjLMvlLgvKy5pFny2ASWaT49Q==
+
+"@posthog/hog-linux-x64-musl@1.3.1":
+  version "1.3.1"
+  resolved "https://registry.yarnpkg.com/@posthog/hog-linux-x64-musl/-/hog-linux-x64-musl-1.3.1.tgz#41828e35400b144bdd93d435a663f7a0af0de502"
+  integrity sha512-5i+yLeFc2PIHT9FadibCywlXr/57W3ixyJuJAe5nnWTrV4k2aUKLz2UvVs4+ssolo4470pWjRlbzz80DXXnSug==
+
+"@posthog/hog-linux-x64@1.3.1":
+  version "1.3.1"
+  resolved "https://registry.yarnpkg.com/@posthog/hog-linux-x64/-/hog-linux-x64-1.3.1.tgz#15cff8c7fee27f6dadab5b4cfdddd9d1ecb1096a"
+  integrity sha512-xEPEzBb7Z0280mENOwh//TRF+co0OFVLLqH37rb9KFmgiWgqcxbqnfLRu99avnvZtS+URuPLXg3Ix8w2KpaD4w==
+
+"@posthog/hog-windows-arm64@1.3.1":
+  version "1.3.1"
+  resolved "https://registry.yarnpkg.com/@posthog/hog-windows-arm64/-/hog-windows-arm64-1.3.1.tgz#7b2e858df65fc6602db2c98a2d885d4118f33592"
+  integrity sha512-SvGfovOgZOtJgi1+eQ9LvqipIxjhpoLwHAiJcZN+ffx3YYn5s6GlsZczQFtNom0FS+/12Dg+VwTlRV/6549hJA==
+
+"@posthog/hog-windows-x64@1.3.1":
+  version "1.3.1"
+  resolved "https://registry.yarnpkg.com/@posthog/hog-windows-x64/-/hog-windows-x64-1.3.1.tgz#66c87bcc0bd263849693627bafd9063491228776"
+  integrity sha512-+oIPoUNi0QfqVFikG13uZxHba/v5kWBcZCoH9y0Ct6z/G3CiwHEB/yLONJcJh/nnCTgLofO48gNwHwfX74n0hw==
+
 "@posthog/types@^1.428.2":
   version "1.428.2"
   resolved "https://registry.yarnpkg.com/@posthog/types/-/types-1.428.2.tgz#8c01aadbb8b07d2f7745913094f3a481be284c41"
@@ -3381,6 +3421,20 @@ hasown@^2.0.2:
   dependencies:
     function-bind "^1.1.2"
 
+hog@^1.3.1:
+  version "1.3.1"
+  resolved "https://registry.yarnpkg.com/hog/-/hog-1.3.1.tgz#1d38c1a65c13287fde6821bfa4010135f22be6ad"
+  integrity sha512-MOrqlT6qPzvNd2nUFFz30XRTHuH1PXDdqfk5ZpjBhsTkVYHTAkMLVs5xf4GQYjW7jh3W95cYBOwgtRN/SIYm9g==
+  optionalDependencies:
+    "@posthog/hog-darwin-arm64" "1.3.1"
+    "@posthog/hog-darwin-x64" "1.3.1"
+    "@posthog/hog-linux-arm64" "1.3.1"
+    "@posthog/hog-linux-arm64-musl" "1.3.1"
+    "@posthog/hog-linux-x64" "1.3.1"
+    "@posthog/hog-linux-x64-musl" "1.3.1"
+    "@posthog/hog-windows-arm64" "1.3.1"
+    "@posthog/hog-windows-x64" "1.3.1"
+
 hookable@^5.5.3:
   version "5.5.3"
   resolved "https://registry.yarnpkg.com/hookable/-/hookable-5.5.3.tgz#6cfc358984a1ef991e2518cb9ed4a778bbd3215d"
@@ -5109,6 +5163,13 @@ posthog-js@1:
     query-selector-shadow-dom "^1.0.1"
     web-vitals "^6.2.1"
     web-vitals-soft-navs "npm:web-vitals@6.2.1"
+
+posthog-node@^6.9.2:
+  version "6.9.2"
+  resolved "https://registry.yarnpkg.com/posthog-node/-/posthog-node-6.9.2.tgz#3260b9a8d51a7614befc0a8523867a08084b8f02"
+  integrity sha512-eaoUPQ0gQ1xfdtNZB6wuzAXwbxFJvNGHA8jX+JG5M+C0+sBWfgkghELwRR0I9IU3grrsIbshI4qBujwK77NrYQ==
+  dependencies:
+    "@posthog/core" "^1.73.2"
 
 preact@^10.29.3:
   version "10.29.8"
