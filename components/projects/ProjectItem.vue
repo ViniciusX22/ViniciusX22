@@ -5,6 +5,7 @@
     <a
       :href="url"
       target="_blank"
+      @click="posthog?.capture('project_opened', { project_name: name, project_url: url }); posthog?.logger.info('project opened', { project_name: name })"
     >
       <div
         class="w-[var(--w)] h-[var(--h)] relative flex flex-col gap-1 bg-gray-950 text-slate-100 hover:text-gray-200 rounded-lg"
@@ -69,6 +70,7 @@ const descriptionEl = ref<HTMLElement>()
 
 const isMobile = useBreakpoints(breakpointsTailwind).smallerOrEqual('md')
 const { locale } = useI18n()
+const { $posthog: posthog } = useNuxtApp()
 
 const localizedDescription = computed(() => description[locale.value as keyof ProjectDescription] || description.pt)
 

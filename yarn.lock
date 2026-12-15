@@ -1077,6 +1077,69 @@
   resolved "https://registry.yarnpkg.com/@polka/url/-/url-1.0.0-next.28.tgz#d45e01c4a56f143ee69c54dd6b12eade9e270a73"
   integrity sha512-8LduaNlMZGwdZ6qWrKlfa+2M4gahzFkprZiAt2TF8uS0qQgBizKXpXURqvTJ4WtmupWxaLqjRb2UCTe72mu+Aw==
 
+"@posthog/browser-common@^0.16.5":
+  version "0.16.5"
+  resolved "https://registry.yarnpkg.com/@posthog/browser-common/-/browser-common-0.16.5.tgz#5eb87d9a67bcb0ced8b66d5a0c2a9e8ea4284607"
+  integrity sha512-4UhEdcX47qse3wj/I7jgFm021qd4dPal2p+O92M7S3ImEBETm1Iqfc2HwYqo/R6gHCeqL8Ra/nRr7e800CQntQ==
+  dependencies:
+    "@posthog/core" "^1.73.1"
+    "@posthog/types" "^1.428.2"
+    dompurify "^3.5.0"
+    fflate "^0.4.8"
+    preact "^10.29.3"
+
+"@posthog/core@^1.73.1", "@posthog/core@^1.73.2":
+  version "1.73.2"
+  resolved "https://registry.yarnpkg.com/@posthog/core/-/core-1.73.2.tgz#9eecaebf8bb6f63a33a92f83c403489dd8ea7702"
+  integrity sha512-l3Zep6Uk+LOai+vfPw3E9fOffYJk8BgCEJBgINme3LalN0cfpvblsx0RcaLLt2/rE+MPyzWLA60jP8GHB1ioXA==
+  dependencies:
+    "@posthog/types" "^1.428.2"
+
+"@posthog/hog-darwin-arm64@1.3.1":
+  version "1.3.1"
+  resolved "https://registry.yarnpkg.com/@posthog/hog-darwin-arm64/-/hog-darwin-arm64-1.3.1.tgz#03eb22ecef86d162a5bd08819f1976a2b6867d49"
+  integrity sha512-XE4jS7AvJme/X6QyoIZVyGnfXNlfr6Ef7T+4pT5lTlHvA7JZc9xcmvn4DiiXLGQ5Bnd9l7t0eCIxSHs3Li2bOA==
+
+"@posthog/hog-darwin-x64@1.3.1":
+  version "1.3.1"
+  resolved "https://registry.yarnpkg.com/@posthog/hog-darwin-x64/-/hog-darwin-x64-1.3.1.tgz#877d0b0709706156ebe09bb73bab5b13d8d6952e"
+  integrity sha512-RjxYnkbOFQe3PliJQxre0MFdx5AXc14oXBJ2gUiRjqpv4pR9+MeeOwUWKU6PcSVQjZDxsQSf8JViZM5lnWI5eQ==
+
+"@posthog/hog-linux-arm64-musl@1.3.1":
+  version "1.3.1"
+  resolved "https://registry.yarnpkg.com/@posthog/hog-linux-arm64-musl/-/hog-linux-arm64-musl-1.3.1.tgz#aaaebe601dc579dc6e24aa803c65011f81a9bb9e"
+  integrity sha512-W0psCq75GmABXiTrGDDrAKMdezta4CkgjSuHf2DV9wT/koyAAwomQuOdX1KKlRJK0lMX/D9tXHt3mz0FJVhZuQ==
+
+"@posthog/hog-linux-arm64@1.3.1":
+  version "1.3.1"
+  resolved "https://registry.yarnpkg.com/@posthog/hog-linux-arm64/-/hog-linux-arm64-1.3.1.tgz#c658f229c53a9028142e5b8d87501459c3db7de9"
+  integrity sha512-JNVZzFj2Q1kKuL2KY2DDCJrgiUKhgKxV6UND3gLmfJ/2iX47dw4yedrkuPCbnOjLMvlLgvKy5pFny2ASWaT49Q==
+
+"@posthog/hog-linux-x64-musl@1.3.1":
+  version "1.3.1"
+  resolved "https://registry.yarnpkg.com/@posthog/hog-linux-x64-musl/-/hog-linux-x64-musl-1.3.1.tgz#41828e35400b144bdd93d435a663f7a0af0de502"
+  integrity sha512-5i+yLeFc2PIHT9FadibCywlXr/57W3ixyJuJAe5nnWTrV4k2aUKLz2UvVs4+ssolo4470pWjRlbzz80DXXnSug==
+
+"@posthog/hog-linux-x64@1.3.1":
+  version "1.3.1"
+  resolved "https://registry.yarnpkg.com/@posthog/hog-linux-x64/-/hog-linux-x64-1.3.1.tgz#15cff8c7fee27f6dadab5b4cfdddd9d1ecb1096a"
+  integrity sha512-xEPEzBb7Z0280mENOwh//TRF+co0OFVLLqH37rb9KFmgiWgqcxbqnfLRu99avnvZtS+URuPLXg3Ix8w2KpaD4w==
+
+"@posthog/hog-windows-arm64@1.3.1":
+  version "1.3.1"
+  resolved "https://registry.yarnpkg.com/@posthog/hog-windows-arm64/-/hog-windows-arm64-1.3.1.tgz#7b2e858df65fc6602db2c98a2d885d4118f33592"
+  integrity sha512-SvGfovOgZOtJgi1+eQ9LvqipIxjhpoLwHAiJcZN+ffx3YYn5s6GlsZczQFtNom0FS+/12Dg+VwTlRV/6549hJA==
+
+"@posthog/hog-windows-x64@1.3.1":
+  version "1.3.1"
+  resolved "https://registry.yarnpkg.com/@posthog/hog-windows-x64/-/hog-windows-x64-1.3.1.tgz#66c87bcc0bd263849693627bafd9063491228776"
+  integrity sha512-+oIPoUNi0QfqVFikG13uZxHba/v5kWBcZCoH9y0Ct6z/G3CiwHEB/yLONJcJh/nnCTgLofO48gNwHwfX74n0hw==
+
+"@posthog/types@^1.428.2":
+  version "1.428.2"
+  resolved "https://registry.yarnpkg.com/@posthog/types/-/types-1.428.2.tgz#8c01aadbb8b07d2f7745913094f3a481be284c41"
+  integrity sha512-Kq5nLcQ6BZIaDms7hvKYBePVopuCaivYCVu0OWxjRetjav0jjoiYGLMJkRYd5rNDnmYhEoeQ3GWdVdK9z3u0pw==
+
 "@redocly/ajv@^8.11.2":
   version "8.11.2"
   resolved "https://registry.yarnpkg.com/@redocly/ajv/-/ajv-8.11.2.tgz#46e1bf321ec0ac1e0fd31dea41a3d1fcbdcda0b5"
@@ -1335,6 +1398,11 @@
   version "7.5.8"
   resolved "https://registry.yarnpkg.com/@types/semver/-/semver-7.5.8.tgz#8268a8c57a3e4abd25c165ecd36237db7948a55e"
   integrity sha512-I8EUhyrgfLrcTkzV3TSsGyl1tSuPrEDzr0yd5m90UgNxQkyDXULk3b6MlQqTCpZpNtWe1K0hzclnZkTcLBe2UQ==
+
+"@types/trusted-types@^2.0.7":
+  version "2.0.7"
+  resolved "https://registry.yarnpkg.com/@types/trusted-types/-/trusted-types-2.0.7.tgz#baccb07a970b91707df3a3e8ba6896c57ead2d11"
+  integrity sha512-ScaPdn1dQczgbl0QFTeTOmVHFULt394XJgOQNoyVhZ6r2vLnMLJfBPd53SB52T/3G36VI1/g2MZaX0cwDuXsfw==
 
 "@types/web-bluetooth@^0.0.20":
   version "0.0.20"
@@ -2290,6 +2358,11 @@ copy-anything@^3.0.2:
   dependencies:
     is-what "^4.1.8"
 
+core-js@^3.49.0:
+  version "3.51.0"
+  resolved "https://registry.yarnpkg.com/core-js/-/core-js-3.51.0.tgz#9a7b197159ab83173b50efbe0c4846bec94b3abb"
+  integrity sha512-7bDKx/5jm5MxzsXxc93g6Z2+4ZsuT/MddrfRmTDJNAkWsYWHU8EVNEsBiIEWnMAMCHMmRfUEjkuo3jeNBOIHRw==
+
 core-util-is@~1.0.0:
   version "1.0.3"
   resolved "https://registry.yarnpkg.com/core-util-is/-/core-util-is-1.0.3.tgz#a6042d3634c2b27e9328f837b965fac83808db85"
@@ -2600,6 +2673,13 @@ domhandler@^5.0.2, domhandler@^5.0.3:
   integrity sha512-cgwlv/1iFQiFnU96XXgROh8xTeetsnJiDsTc7TYCLFd9+/WNkIqPTxiM/8pSd8VIrhXGTf1Ny1q1hquVqDJB5w==
   dependencies:
     domelementtype "^2.3.0"
+
+dompurify@^3.5.0:
+  version "3.5.1"
+  resolved "https://registry.yarnpkg.com/dompurify/-/dompurify-3.5.1.tgz#554f0ec067e61a0952c4d922e4a89b0809331558"
+  integrity sha512-9fRTM0QJhaSDzR2y4Ym59AW3J3wvNIsQrFQmDilCsExEA/Daks2t5UXh75tE38PB7v8S2/3+JP1UT89Zo9YvEg==
+  optionalDependencies:
+    "@types/trusted-types" "^2.0.7"
 
 domutils@^3.0.1:
   version "3.2.2"
@@ -3002,6 +3082,11 @@ fdir@^6.2.0, fdir@^6.4.2, fdir@^6.4.3:
   resolved "https://registry.yarnpkg.com/fdir/-/fdir-6.4.3.tgz#011cdacf837eca9b811c89dbb902df714273db72"
   integrity sha512-PMXmW2y1hDDfTSRc9gaXIuCCRpuoz3Kaz8cUelp3smouvfT632ozg2vrT6lJsHKKOF59YLbOGfAWGUcKEfRMQw==
 
+fflate@^0.4.8:
+  version "0.4.9"
+  resolved "https://registry.yarnpkg.com/fflate/-/fflate-0.4.9.tgz#b5d1fd9776e4d3cbcd1a83a1f163b984a0972e21"
+  integrity sha512-zdxgIEddhfsyCaWpJ2SdXEP8ZMrKJ6+5jl4OupODcywU0IhRk6gdXuVGcPICyfx2H97hVK7xmJtRLPjkxAX8Vw==
+
 file-entry-cache@^6.0.1:
   version "6.0.1"
   resolved "https://registry.yarnpkg.com/file-entry-cache/-/file-entry-cache-6.0.1.tgz#211b2dd9659cb0394b073e7323ac3c933d522027"
@@ -3335,6 +3420,20 @@ hasown@^2.0.2:
   integrity sha512-0hJU9SCPvmMzIBdZFqNPXWa6dqh7WdH0cII9y+CyS8rG3nL48Bclra9HmKhVVUHyPWNH5Y7xDwAB7bfgSjkUMQ==
   dependencies:
     function-bind "^1.1.2"
+
+hog@^1.3.1:
+  version "1.3.1"
+  resolved "https://registry.yarnpkg.com/hog/-/hog-1.3.1.tgz#1d38c1a65c13287fde6821bfa4010135f22be6ad"
+  integrity sha512-MOrqlT6qPzvNd2nUFFz30XRTHuH1PXDdqfk5ZpjBhsTkVYHTAkMLVs5xf4GQYjW7jh3W95cYBOwgtRN/SIYm9g==
+  optionalDependencies:
+    "@posthog/hog-darwin-arm64" "1.3.1"
+    "@posthog/hog-darwin-x64" "1.3.1"
+    "@posthog/hog-linux-arm64" "1.3.1"
+    "@posthog/hog-linux-arm64-musl" "1.3.1"
+    "@posthog/hog-linux-x64" "1.3.1"
+    "@posthog/hog-linux-x64-musl" "1.3.1"
+    "@posthog/hog-windows-arm64" "1.3.1"
+    "@posthog/hog-windows-x64" "1.3.1"
 
 hookable@^5.5.3:
   version "5.5.3"
@@ -5049,6 +5148,34 @@ postcss@^8.4.47, postcss@^8.4.48, postcss@^8.4.49, postcss@^8.5.1, postcss@^8.5.
     picocolors "^1.1.1"
     source-map-js "^1.2.1"
 
+posthog-js@1:
+  version "1.459.2"
+  resolved "https://registry.yarnpkg.com/posthog-js/-/posthog-js-1.459.2.tgz#10883d272c0fea8a2d441030a3ce85d242bbeb54"
+  integrity sha512-LbiBK74W1IqO0nKAcBAGa9P68yVhhNMZuXXJqnLNK+HNRRRqOpBhv5/OviZ/6qUHLGBhTTYO57GpnBVdr9bC9Q==
+  dependencies:
+    "@posthog/browser-common" "^0.16.5"
+    "@posthog/core" "^1.73.2"
+    "@posthog/types" "^1.428.2"
+    core-js "^3.49.0"
+    dompurify "^3.5.0"
+    fflate "^0.4.8"
+    preact "^10.29.3"
+    query-selector-shadow-dom "^1.0.1"
+    web-vitals "^6.2.1"
+    web-vitals-soft-navs "npm:web-vitals@6.2.1"
+
+posthog-node@^6.9.2:
+  version "6.9.2"
+  resolved "https://registry.yarnpkg.com/posthog-node/-/posthog-node-6.9.2.tgz#3260b9a8d51a7614befc0a8523867a08084b8f02"
+  integrity sha512-eaoUPQ0gQ1xfdtNZB6wuzAXwbxFJvNGHA8jX+JG5M+C0+sBWfgkghELwRR0I9IU3grrsIbshI4qBujwK77NrYQ==
+  dependencies:
+    "@posthog/core" "^1.73.2"
+
+preact@^10.29.3:
+  version "10.29.8"
+  resolved "https://registry.yarnpkg.com/preact/-/preact-10.29.8.tgz#fc85b82dc2474e245b1430b51781d417361f5fc3"
+  integrity sha512-ej2aVZ+vZ8WO7tvlQWRM9N63A0KzF9q4mWJfDUHgYaIofWY9hu74QdnQrjoPMmZi2/nZ5gN0bJCQF49xQqx09Q==
+
 prelude-ls@^1.2.1:
   version "1.2.1"
   resolved "https://registry.yarnpkg.com/prelude-ls/-/prelude-ls-1.2.1.tgz#debc6489d7a6e6b0e7611888cec880337d316396"
@@ -5086,6 +5213,11 @@ punycode@^2.1.0:
   version "2.3.1"
   resolved "https://registry.yarnpkg.com/punycode/-/punycode-2.3.1.tgz#027422e2faec0b25e1549c3e1bd8309b9133b6e5"
   integrity sha512-vYt7UD1U9Wg6138shLtLOvdAu+8DsC/ilFtEVHcH+wydcSpNE20AfSOduf6MkRFahL5FY7X1oU7nKVZFtfq8Fg==
+
+query-selector-shadow-dom@^1.0.1:
+  version "1.0.1"
+  resolved "https://registry.yarnpkg.com/query-selector-shadow-dom/-/query-selector-shadow-dom-1.0.1.tgz#1c7b0058eff4881ac44f45d8f84ede32e9a2f349"
+  integrity sha512-lT5yCqEBgfoMYpf3F2xQRK7zEr1rhIIZuceDK6+xRkJQ4NMbHTwXqk4NkwDwQMNqXgG9r9fyHnzwNVs6zV5KRw==
 
 queue-microtask@^1.2.2:
   version "1.2.3"
@@ -6301,6 +6433,16 @@ vue@^3.4.15, vue@^3.5.13:
     "@vue/runtime-dom" "3.5.13"
     "@vue/server-renderer" "3.5.13"
     "@vue/shared" "3.5.13"
+
+"web-vitals-soft-navs@npm:web-vitals@6.2.1":
+  version "6.2.1"
+  resolved "https://registry.yarnpkg.com/web-vitals/-/web-vitals-6.2.1.tgz#1a5c857ceffc8cc25d3977f91b05f2a37505353c"
+  integrity sha512-rLcLXA2sx6+9dE88NHFubwTtGxpK4yYBLj6qHPdFoCaLr0cXGb4efOqtKLlm4loGA4OEKHIQKMKzZkKyOh5ctw==
+
+web-vitals@^6.2.1:
+  version "6.2.3"
+  resolved "https://registry.yarnpkg.com/web-vitals/-/web-vitals-6.2.3.tgz#8581188b2a46875d04b9536ab06b352e3a0468b8"
+  integrity sha512-Dmy+vdO1UPMqXiAtZSNayhl4f794Bxfd94W4HIj2HlYtczEQfEOon969memlcpcHrTuOKLa5baFjX7WbgmOq+A==
 
 webidl-conversions@^3.0.0:
   version "3.0.1"
