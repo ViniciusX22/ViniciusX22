@@ -20,6 +20,9 @@ export function useServerPostHog(): PostHog | null {
     return null
   }
 
+  // Skip PostHog in development so local analytics and exceptions don't reach the production project
+  if (process.env.NODE_ENV !== 'production') return null
+
   if (!posthogClient) {
     posthogClient = new PostHog(publicKey, {
       host: String(runtimeConfig.public.posthog?.host || 'https://us.i.posthog.com'),

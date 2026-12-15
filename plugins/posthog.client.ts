@@ -17,6 +17,11 @@ export default defineNuxtPlugin((nuxtApp) => {
     return { provide: { posthog: undefined as PostHog | undefined } }
   }
 
+  // Skip PostHog in development so local analytics and exceptions don't reach the production project
+  if (import.meta.env.DEV) {
+    return { provide: { posthog: undefined as PostHog | undefined } }
+  }
+
   const host = String(runtimeConfig.public.posthog.host || 'https://us.i.posthog.com')
 
   const posthogClient = posthog.init(publicKey, {
